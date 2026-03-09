@@ -1,0 +1,36 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.class
+*.so
+.Python
+
+# Virtual Environment (DON'T UPLOAD THIS!)
+venv/
+env/
+ENV/
+
+# Models (TOO BIG - will upload separately)
+models/roberta/pytorch_model.bin
+models/roberta/model.safetensors
+models/distilbert/pytorch_model.bin
+models/distilbert/model.safetensors
+
+# Data
+data/raw/*
+data/processed/*.csv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Archives
+*.zip

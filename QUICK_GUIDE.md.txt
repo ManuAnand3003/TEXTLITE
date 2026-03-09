@@ -1,0 +1,67 @@
+# 🎯 Quick Start Guide 
+
+## ⚡ Quick Setup (No Model Training Required!)
+
+### Step 1: Install Python Packages 
+```bash
+# Create virtual environment
+python -m venv venv
+
+# Activate it
+venv\Scripts\activate  # Windows
+# source venv/bin/activate  # Mac/Linux
+
+# Install dependencies
+pip install -r requirements.txt
+```
+
+### Step 2: Download Pre-Trained Models 
+```bash
+# Downloads models automatically from cloud
+python download_models.py
+```
+
+**That's it!** Models are already trained with 92%-98% accuracy.
+
+### Step 3: Run the Application 
+
+**Terminal 1 - API Server:**
+```bash
+python src/api.py
+```
+
+**Terminal 2 - Web Interface:**
+```bash
+streamlit run frontend/app.py
+```
+
+**Open browser:** http://localhost:8501
+
+---
+
+## 🎨 Features to Test
+
+1. **Single Text Analysis** - Test emotion detection
+2. **Paragraph Analysis** - Analyzes full paragraphs automatically
+3. **Model Comparison** - Compare RoBERTa vs DistilBERT
+
+## 📊 Test Examples
+
+- "Today is my birthday and I'm really excited!" → **joy/excitement**
+- "I'm feeling down and heartbroken." → **sadness**
+- "I'm furious about this situation!" → **anger**
+
+---
+
+## 🆘 Troubleshooting
+
+**Models not downloading?**
+- Check internet connection
+- Manually download from Google Drive links in download_models.py
+
+**API won't start?**
+- Make sure models are in `models/roberta/` and `models/distilbert/`
+- Run: `python download_models.py`
+
+---
+

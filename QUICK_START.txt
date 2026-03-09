@@ -1,0 +1,99 @@
+# ⚡ ULTRA QUICK START
+
+## You have a folder with an AI emotion detection system
+
+---
+
+## OPTION 1: Automatic Setup (EASIEST)
+
+### Windows:
+1. Open the folder
+2. Double-click `setup.bat`
+3. Wait for it to finish
+4. Then run: `python src/model_training.py`
+
+### Mac/Linux:
+1. Open terminal in this folder
+2. Run: `./setup.sh`
+3. Then run: `python src/model_training.py`
+
+---
+
+## OPTION 2: Manual Setup (5 commands)
+
+Open terminal/command prompt in this folder, then:
+
+```bash
+# 1. Install packages (5 min)
+pip install -r requirements.txt
+
+# 2. Download data (1 min)
+python -c "import nltk; nltk.download('punkt'); nltk.download('wordnet')"
+
+# 3. Prepare data (2 min)
+python src/data_preparation.py
+
+# 4. Train models (30-60 min) ⚠️ TAKES LONGEST
+python src/model_training.py
+
+# 5. Test it works (30 sec)
+python examples.py
+```
+
+---
+
+## Then Use It:
+
+### Web Interface (Best for demos):
+```bash
+# Terminal 1:
+python src/api.py
+
+# Terminal 2 (new terminal):
+streamlit run frontend/app.py
+```
+
+Then open browser to: http://localhost:8501
+
+### Python Code:
+```python
+from src.inference import DualModelPredictor
+
+predictor = DualModelPredictor()
+result = predictor.predict("I am so happy!")
+print(result)
+```
+
+---
+
+## What's in this folder?
+
+- `src/` - The AI code
+- `frontend/` - Web interface
+- `tests/` - Tests
+- `requirements.txt` - Packages needed
+- `HOW_TO_USE.md` - Detailed guide ← Read this if stuck!
+
+---
+
+## ⚠️ IMPORTANT
+
+**You MUST train the models first!**
+
+Run: `python src/model_training.py`
+
+This creates the AI models in the `models/` folder.
+
+Without this, nothing will work!
+
+Takes 30-60 minutes - be patient!
+
+---
+
+## Need help?
+
+Read `HOW_TO_USE.md` for detailed step-by-step instructions.
+
+---
+
+**That's it! Start with the 5 commands above.** ⚡
